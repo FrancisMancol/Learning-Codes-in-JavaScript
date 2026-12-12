@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Practice Lab</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="lab.js" defer></script>
+  <script src="01-hello-javascript.js" defer></script>
+  <script src="02-number-basics.js" defer></script>
+  <script src="03-even-or-odd.js" defer></script>
+  <script src="04-temperature-converter.js" defer></script>
+  <script src="05-count-with-a-loop.js" defer></script>
+  <script src="06-clean-up-text.js" defer></script>
+  <script src="07-palindrome-checker.js" defer></script>
+  <script src="08-array-basics.js" defer></script>
+  <script src="09-map-a-list.js" defer></script>
+  <script src="10-filter-a-list.js" defer></script>
+  <script src="11-add-a-list.js" defer></script>
+  <script src="12-sort-numbers.js" defer></script>
+  <script src="13-build-an-object.js" defer></script>
+  <script src="14-count-words.js" defer></script>
+  <script src="15-remove-duplicates.js" defer></script>
+  <script src="16-roll-a-die.js" defer></script>
+  <script src="17-format-a-date.js" defer></script>
+  <script src="18-parse-json.js" defer></script>
+  <script src="19-create-a-dom-element.js" defer></script>
+  <script src="20-handle-a-click.js" defer></script>
+  <script src="21-change-a-css-class.js" defer></script>
+  <script src="22-build-a-list.js" defer></script>
+  <script src="23-calculate-a-tip.js" defer></script>
+  <script src="24-wait-with-async-and-await.js" defer></script>
+  <script src="25-make-a-countdown.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>JavaScript Practice Lab</h1>
+    <p>25 examples, from your first string to a working countdown.</p>
+  </header>
+  <main class="layout">
+    <nav aria-label="Lessons">
+      <label for="lesson-picker">Choose a lesson</label>
+      <select id="lesson-picker"></select>
+      <a id="source-link">Open this lesson’s JavaScript file</a>
+    </nav>
+    <article id="lesson"></article>
+  </main>
+  <template id="lesson-template">
+    <h2></h2>
+    <p class="description"></p>
+    <form>
+      <label for="example-input"></label>
+      <div class="controls">
+        <input id="example-input" type="text" autocomplete="off">
+        <button type="submit">Run example</button>
+      </div>
+    </form>
+    <h3>Output</h3>
+    <div class="preview" aria-live="polite"></div>
+    <h3>JavaScript</h3>
+    <pre><code></code></pre>
+    <p class="challenge"></p>
+  </template>
+</body>
+</html>
